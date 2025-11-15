@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MF0 version="1.1" packageUris="http://schema.mathworks.com/mf0/faultinfo_datamodel/R2021a">
+  <faultinfo.FailureModeContainer type="faultinfo.FailureModeContainer" uuid="16c6864d-22ce-4688-bc0a-bde724b89de7">
+    <failureModes type="faultinfo.FailureMode" uuid="a56e52a0-0c43-40b0-9594-35f4f33bfe15">
+      <ID>1</ID>
+      <associatedFaults type="faultinfo.SSFault" uuid="735f06f8-a3f1-4833-adb8-e5b0aa13413d"/>
+      <faultSubsystemName>BatteryEquivalentCircuit_fault</faultSubsystemName>
+      <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
+    </failureModes>
+    <failureModes type="faultinfo.FailureMode" uuid="4f12e64b-abb3-4e32-816d-c37a158bb06c">
+      <ID>2</ID>
+      <associatedFaults type="faultinfo.SSFault" uuid="0ab00740-179d-4df8-b3e1-43d89c93d93f"/>
+      <faultSubsystemName>BatteryEquivalentCircuit1_fault</faultSubsystemName>
+      <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
+    </failureModes>
+    <faultModelName>ThermalRunawayFaultModelTwoCell_FaultModel</faultModelName>
+    <faultModelUUID>248f6c49-a25c-48fc-a074-f5ed776c3a09</faultModelUUID>
+  </faultinfo.FailureModeContainer>
+  <faultinfo.FaultContainerSet type="faultinfo.FaultContainerSet" uuid="db923ca3-147b-4b26-be41-4c4996a7063a">
+    <conditionals type="faultinfo.conditional.Conditional" uuid="22618944-9fa1-411c-aee8-0a4f60cccf78">
+      <checksum>00000000-0000-0000-0000-000000000000</checksum>
+      <condition>x == true</condition>
+      <mustBeLogged>false</mustBeLogged>
+      <name>SampleConditional</name>
+      <resyncRefBlkID></resyncRefBlkID>
+      <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
+      <symbols type="faultinfo.conditional.ExpressionSymbol" uuid="e5bb16e0-3a79-4001-b03f-92294a04d529">
+        <expression>true</expression>
+        <name>x</name>
+      </symbols>
+    </conditionals>
+    <faultContainers type="faultinfo.FaultContainer" uuid="76ce69be-beb9-44e9-8a3d-046b38f3632a">
+      <activeFault type="faultinfo.SSFault" uuid="735f06f8-a3f1-4833-adb8-e5b0aa13413d"/>
+      <faultedEntityID>SSSubelement|ThermalRunawayFaultModelTwoCell:1|Exothermic reactions</faultedEntityID>
+      <faultedEntityName>ThermalRunawayFaultModelTwoCell/Battery Equivalent Circuit/Exothermic reactions</faultedEntityName>
+      <faults type="faultinfo.SSFault" uuid="735f06f8-a3f1-4833-adb8-e5b0aa13413d">
+        <checksum>00000000-0000-0000-0000-000000000000</checksum>
+        <faultDescription></faultDescription>
+        <faultName>BatteryEquivalentCircuit_fault</faultName>
+        <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
+        <triggerOn type="faultinfo.PermanentTrigger" uuid="6d9c66b2-4271-44d3-af20-aa22023801cc">
+          <isPersistent>true</isPersistent>
+        </triggerOn>
+      </faults>
+      <isEnabled>true</isEnabled>
+    </faultContainers>
+    <faultContainers type="faultinfo.FaultContainer" uuid="38a4a477-a302-44af-a8a2-ab5281aa8549">
+      <activeFault type="faultinfo.SSFault" uuid="0ab00740-179d-4df8-b3e1-43d89c93d93f"/>
+      <faultedEntityID>SSSubelement|ThermalRunawayFaultModelTwoCell:18|Exothermic reactions</faultedEntityID>
+      <faultedEntityName>ThermalRunawayFaultModelTwoCell/Battery Equivalent Circuit1/Exothermic reactions</faultedEntityName>
+      <faults type="faultinfo.SSFault" uuid="0ab00740-179d-4df8-b3e1-43d89c93d93f">
+        <checksum>00000000-0000-0000-0000-000000000000</checksum>
+        <faultDescription></faultDescription>
+        <faultName>BatteryEquivalentCircuit1_fault</faultName>
+        <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
+        <triggerOn type="faultinfo.PermanentTrigger" uuid="b0c30a63-7e44-427a-a84d-79714f95849f">
+          <isPersistent>true</isPersistent>
+        </triggerOn>
+      </faults>
+      <isEnabled>true</isEnabled>
+    </faultContainers>
+    <isEnabled>true</isEnabled>
+    <lastUpdatedAt>2024-03-19T13:49:43</lastUpdatedAt>
+    <modelName>ThermalRunawayFaultModelTwoCell</modelName>
+    <modelUUID>72155f03-8692-410d-b297-24ea3ed21053</modelUUID>
+  </faultinfo.FaultContainerSet>
+</MF0>
